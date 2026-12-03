@@ -1,22 +1,27 @@
 ## TO INSTALL
     sudo apt install git
-    # DEPRECATED sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)" #OH MY ZSH
+    sudo apr install zsh
+    sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)" #OH MY ZSH
     sudo apt install zsh
-    sudo apt install fzf
-    sudo apt install stow
+    sudo apt install fzf # DEPRECATED
+    brew install fzf
 
 ## HOW TO USE 
 
 stow permette di creare ricorsivamente symbolic link di tutti file e directories, presenti nella directory specificata, all'interno della directory padre.
 Affinche' non vada a creare symbolic link per anche le carte e' importante creare manualmente le directory .config e .config/custom
 
-sudo apt install stow
+    # sudo apt install stow # DEPRECATED
 
-mkdir .config
-mkdir .config/custom
-mkdir .config/custom/starting_scripts
+    mkdir .config
+    mkdir .config/custom
+    mkdir .config/custom/starting_scripts
 
-stow ./
+    # stow ./ # DEPRECATE
+    
+    ln -s ~/.dotfiles/.zshrc ~/
+    ln -s ~/.dotfiles/.config/nvim ~/.config/
+    ln -s ~/.dotfiles/.config/custom/* ~/.config/custom/
 
 ## FIXES
 
