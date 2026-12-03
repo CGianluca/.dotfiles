@@ -3,6 +3,7 @@
     sudo apr install zsh
     sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)" #OH MY ZSH
     sudo apt install zsh
+    sudo apt install clang
     sudo apt install fzf # DEPRECATED
     brew install fzf
 
@@ -35,9 +36,10 @@ _ Selezionare il font le impostazioni del terminale
 
     In caso di errore nel download eseguire :MasonInstall [lsp-server-name], il log mostrato premedo ENTER sulla freccetta e' meglio di MasonLog
 
-    sudo apt install python3.13-venv 
+    sudo apt install python3-venv 
     sudo apt install python3-pip
     sudo apt install bundler
+    sudo apt install npm
 
 # Telescope
     sudo apt install ripgrep
