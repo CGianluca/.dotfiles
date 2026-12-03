@@ -1,6 +1,7 @@
 ## TO INSTALL
     sudo apt install git
-    sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)" #OH MY ZSH
+    # DEPRECATED sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)" #OH MY ZSH
+    sudo apt install zsh
     sudo apt install fzf
     sudo apt install stow
 
