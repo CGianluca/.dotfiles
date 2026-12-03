@@ -3,8 +3,6 @@
 
 # Path to your Oh My Zsh installation.
 export ZSH="$HOME/.oh-my-zsh"
-export PATH="$PATH:/opt/nvim-linux-x86_64/bin"
-export PATH="$PATH:/home/linuxbrew/.linuxbrew/bin"
 
 bindkey -e
 unsetopt BEEP
@@ -142,9 +140,4 @@ if [ -d ${ZSH_CUSTOM}starting_scripts ]; then
   unset i
 fi
 
-source /usr/share/doc/fzf/examples/key-bindings.zsh
-
-export PATH=${PATH}:/home/gianluca/.cargo/bin
-
-# opencode
-export PATH=/home/gianluca/.opencode/bin:$PATH
+source <(fzf --zsh)
